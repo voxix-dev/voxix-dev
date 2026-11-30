@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/pfp.png" alt="voxix" width="220">
+<img src="assets/pfp.jpg" alt="voxix" width="220">
 
 </div>
 
